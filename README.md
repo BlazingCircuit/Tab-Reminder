@@ -3,10 +3,10 @@
 A lightweight Manifest V3 browser extension for Brave and Chrome that lets you snooze open tabs and reopen them later with a notification reminder.
 
 ## Features
-- Quick snooze presets: **+15 min**, **+1 hour**, **+3 hours**, and **Tomorrow**.
+- Quick snooze presets: **+15 min**, **+30 min**, and **+1 hour**.
 - **Custom time** selector using a date & time picker.
 - Optional **note** field to remind yourself why you saved the tab.
-- **Auto-close** toggle to close the tab immediately after snoozing.
+- **Close toggle** to close the tab immediately after snoozing.
 - View scheduled tabs directly inside the popup.
 
 ## Project Structure
