@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Reminder",
+  "version": "1.0.0",
+  "description": "Snooze a browser tab and get reminded to reopen it later.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "icons": {
+    "16": "icons/icontested.png",
+    "48": "icons/icontested.png",
+    "128": "icons/icontested.png"
+  },
+ "action": {
+  "default_popup": "popup.html",
+  "default_icon": {
+    "16": "icons/icontested.png",
+    "48": "icons/icontested.png",
+    "128": "icons/icontested.png"
+  }
+},
+
+  "background": {
+    "service_worker": "background.js"
+  }
+}
