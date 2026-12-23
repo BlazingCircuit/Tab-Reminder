@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Remind Me Later",
+  "version": "1.0.0",
+  "description": "Snooze a browser tab and get reminded to reopen it later.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
