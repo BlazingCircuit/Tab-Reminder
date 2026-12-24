@@ -1,4 +1,4 @@
-# Tab Snooze Popup
+# Tab Reminder
 
 A lightweight Manifest V3 browser extension for Brave and Chrome that lets you snooze open tabs and reopen them later with a notification reminder.
 
