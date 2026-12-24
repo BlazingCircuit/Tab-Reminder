@@ -6,17 +6,18 @@
   "permissions": ["tabs", "alarms", "notifications", "storage"],
   "background": {
     "service_worker": "background.js"
-},
+  },
   "icons": {
     "16": "icons/icontested.png",
     "48": "icons/icontested.png",
     "128": "icons/icontested.png"
   },
- "action": {
-  "default_popup": "popup.html",
-  "default_icon": {
-    "16": "icons/icontested.png",
-    "48": "icons/icontested.png",
-    "128": "icons/icontested.png"
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icontested.png",
+      "48": "icons/icontested.png",
+      "128": "icons/icontested.png"
+    }
   }
 }
