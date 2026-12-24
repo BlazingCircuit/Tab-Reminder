@@ -19,7 +19,7 @@ A lightweight Manifest V3 browser extension for Brave and Chrome that lets you s
 1. Download or clone this repository.
 2. Open your browser and go to `brave://extensions` (or `chrome://extensions`).
 3. Enable **Developer mode** in the top-right corner.
-4. Click **Load unpacked** and select the project folder containing `manifest.json`.
+4. Click **Load unpacked** and select the project folder.
 5. Pin the extension to your toolbar for quick access.
 
 ## Copyright
