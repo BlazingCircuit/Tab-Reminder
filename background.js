@@ -1,13 +1,15 @@
 chrome.alarms.onAlarm.addListener(async (alarm) => {
   const data = await chrome.storage.local.get({ reminders: {} });
   const reminder = data.reminders[alarm.name];
-  if (!reminder) return;
+
+  const title = reminder?.title || "Tab Reminder";
+  const message = reminder?.note ? `${title} – ${reminder.note}` : title;
 
   chrome.notifications.create(alarm.name, {
     type: "basic",
     iconUrl: chrome.runtime.getURL("icons/icontested.png"),
-    title: "Tab Reminder",
-    message: reminder.note ? `${reminder.title} — ${reminder.note}` : reminder.title,
+    title: "Tab Hold",
+    message,
     priority: 2
   });
 });
