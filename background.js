@@ -8,7 +8,7 @@ chrome.alarms.onAlarm.addListener(async (alarm) => {
   chrome.notifications.create(alarm.name, {
     type: "basic",
     iconUrl: chrome.runtime.getURL("icons/icontested.png"),
-    title: "Tab Hold",
+    title: "Tab Reminder",
     message,
     priority: 2
   });
